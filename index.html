@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgroNova Farms</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+overflow-x:hidden;
+background:linear-gradient(to right,#e8f5e9,#c8e6c9);
+}
+
+header{
+background:#1b5e20;
+color:white;
+padding:25px;
+text-align:center;
+font-size:35px;
+font-weight:bold;
+letter-spacing:2px;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.hero{
+position:relative;
+}
+
+.hero img{
+width:100%;
+height:650px;
+object-fit:cover;
+}
+
+.overlay{
+position:absolute;
+top:200px;
+left:80px;
+color:white;
+background:rgba(0,0,0,0.4);
+padding:25px;
+border-radius:10px;
+}
+
+.overlay h1{
+font-size:45px;
+margin:0;
+}
+
+.overlay p{
+font-size:22px;
+}
+
+.slider{
+display:flex;
+gap:20px;
+padding:30px;
+}
+
+#images{
+display:flex;
+gap:20px;
+}
+
+.slider img{
+width:280px;
+height:200px;
+border-radius:15px;
+box-shadow:0 4px 8px rgba(0,0,0,0.3);
+}
+
+.section{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:40px;
+}
+
+.card{
+width:320px;
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 6px 12px rgba(0,0,0,0.2);
+border-left:6px solid #2e7d32;
+}
+
+.services{
+text-align:center;
+padding:50px;
+background:#f1f8e9;
+}
+
+.service-box{
+display:inline-block;
+width:250px;
+margin:20px;
+padding:20px;
+background:white;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+footer{
+background:#2e7d32;
+color:white;
+display:flex;
+justify-content:space-around;
+padding:30px;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+AgroNova Farms
+</header>
+
+<div class="hero">
+
+<img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854">
+
+<div class="overlay">
+<h1>Modern Agriculture</h1>
+<p>Innovative Farming for Better Tomorrow</p>
+</div>
+
+</div>
+
+<div class="slider">
+
+<div id="images">
+
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+<img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf">
+<img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30">
+<img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca">
+
+</div>
+
+</div>
+
+<div class="section">
+
+<div class="card">
+<h2>About Company</h2>
+Established: 2020<br>
+Employees: 150<br>
+Focus: Organic Farming Solutions
+</div>
+
+<div class="card">
+<h2>Management</h2>
+Founder: Ravi Kumar<br>
+Director: Sneha Patel
+</div>
+
+</div>
+
+<div class="services">
+
+<h2>Our Services</h2>
+
+<div class="service-box">
+<h3>Crop Monitoring</h3>
+AI based crop analysis
+</div>
+
+<div class="service-box">
+<h3>Water Management</h3>
+Smart irrigation systems
+</div>
+
+<div class="service-box">
+<h3>Organic Farming</h3>
+Eco-friendly solutions
+</div>
+
+</div>
+
+<footer>
+
+<div>
+Name: Ravi Kumar<br>
+Phone: 9876543210<br>
+Email: info@agronova.com
+</div>
+
+<div>
+Street: Farm Road<br>
+City: Hyderabad<br>
+State: Telangana<br>
+Country: India
+</div>
+
+</footer>
+
+<script>
+
+let pos = 0;
+let image = document.getElementById("images");
+
+image.innerHTML += image.innerHTML;
+
+function move(){
+
+pos += 2;
+
+if(pos >= image.scrollWidth/2){
+pos = 0;
+}
+
+image.style.transform = "translateX(-"+pos+"px)";
+
+}
+
+setInterval(move,20);
+
+</script>
+
+</body>
+</html>
